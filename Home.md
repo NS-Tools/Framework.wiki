@@ -5,10 +5,11 @@ NS-Tools/Framework is a fork of exploreconsulting/netsuite-fasttrack-toolkit-ss2
 
 The original developers have privated the repository/npm package. Original project license is MIT based on the project.json license grant, and issue#4 under the original repository (https://web.archive.org/web/20201019155508/https://github.com/ExploreConsulting/netsuite-fasttrack-toolkit-ss2/issues/4)
 
-## Breaking changes:
-- No current plans on packaging NS Tools, I envision this will become a package we use git submodules on a parent project for. This will allow us to build the framework/bundle it with your existing codebase.
-- All base records have been moved under DataAccess/BaseRecords
-- All field decorators have been moved under DataAccess/FieldDescriptors. For now we export this from Record.ts, this may be deprecated in the future.
+## Breaking changes (users coming from NFT)
+- The distribution method has changed from a zip file installed in your project to a git submodule approach. If/when Netsuite supports node_modules we will revisit this approach.
+- All base records have been moved under `DataAccess/BaseRecords`
+- All record/sublist field decorators have been moved under `DataAccess/FieldDescriptors`. For now we export this from `Record.ts`/`Sublist.ts`. We may mark these as deprecated in the future.
+- ThirdParty libraries are now moved under `thirdparty`. `thirdparty/core` has libraries required for Framework functionality. See ThirdParty -> Optional for details setup optional dependencies.
 
 ## Installation
 
