@@ -28,11 +28,26 @@ To update run the command `git submodule update --remote` to pull in the latest 
 2. Upload the dist/js folder to your file cabinet
 3. Copy the dist/declarations files to your project mirroring the same access path in your file cabinet.
 
-### New Projects (using starter template)
+### New Projects (using NS-Tools/Framework-Integration base)
 
-Coming soon.
-
+1. Fork the NS-Tools/Framework-Integration repository
+2. Clone the project
+3. Copy `.env.example` to `.env`
+4. Run `npm run template:initialize` to update the environment based on the .env file. This will handle converting the integration project into your project base.
 
 ## ThirdParty Libraries
 
-Coming soon.
+### Core Libraries
+NS Tools Framework includes the following third party frameworks for core functionality.
+
+- Node-SQL-Parser: We only package the transactsql part of the package.
+- Aurelia-Logging: We include this package for `Logger` functionality.
+- Aurelia-Logging-Console: We include this package for `Logger` functionality.
+
+### Optional Libraries
+We offer the following optional packages. To install the optional packages run `npm run thirdparty:provision`, and to update the packages run `npm run thirdparty:update`
+
+- Immutable
+- Lodash
+- BigNumber
+- Moment
