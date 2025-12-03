@@ -18,7 +18,7 @@ NS-Tools/Framework plans to offer two ways to use this project. The first method
 
 #### Submodule
 
-To install, navigate to your source directory, and run the command `git submodule add --depth 1 git@github.com:ns-tools/framework.git`.
+To install, navigate to your source directory, and run the command `git submodule add -b production --depth 1 git@github.com:ns-tools/framework.git`.
 
 To update run the command `git submodule update --remote` to pull in the latest changes to Framework.
 
