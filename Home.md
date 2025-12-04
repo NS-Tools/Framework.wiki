@@ -19,7 +19,9 @@ NS-Tools/Framework plans to offer two ways to use this project. The first method
 
 #### Submodule
 
-To install, navigate to your source directory, and run the command `git submodule add -b production --depth 1 git@github.com:ns-tools/framework.git`.
+To install, navigate to your source directory, and run the command `git submodule add -b production --depth 1 git@github.com:ns-tools/framework.git` from the directory you want framework to clone the subfolder into.
+
+For example if you project lives under src you would run `cd src` and then the git submodule command.
 
 To update run the command `git submodule update --remote` to pull in the latest changes to Framework.
 
@@ -46,7 +48,7 @@ NS Tools Framework includes the following third party frameworks for core functi
 - Aurelia-Logging-Console: We include this package for `Logger` functionality.
 
 ### Optional Libraries
-We offer the following optional packages. To install the optional packages run `npm run thirdparty:provision`, and to update the packages run `npm run thirdparty:update`
+We offer the following optional packages. To install the optional packages run `npm run thirdparty:setup`, and to update the packages run `npm run thirdparty:update` from the framework directory.
 
 - Immutable
 - Lodash
