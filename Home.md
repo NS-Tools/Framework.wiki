@@ -1,12 +1,35 @@
-NS Tools Framework
+# NS Tools Framework
 ==================
 
 NS-Tools/Framework is a fork of exploreconsulting/netsuite-fasttrack-toolkit-ss2.
 
 The original developers have privated the repository/npm package. Original project license is MIT based on the project.json license grant, and issue#4 under the original repository (https://web.archive.org/web/20201019155508/https://github.com/ExploreConsulting/netsuite-fasttrack-toolkit-ss2/issues/4)
 
+# Basic Overview
+
+The framework offers a TypeScript supercharged Netsuite SuiteScript 2.x experience. The core of the framework enhances working n/record, n/search, and n/query.
+
+### Data Access Layer
+
+The data access layer makes working with SuiteScript 2.x n/record a breeze by allowing a record to be represented by a standard TypeScript class.
+
+```typescript
+    class SalesOrder extends SalesOrderBase {
+        // Custom field not part of the standard Netsuite record
+        @FieldType.freeformtext
+        custbody_notes: string;
+    }
+
+    const order = new SalesOrder(1234);
+    log.debug('Notes', order.custbody_notes);
+
+    for (const line of order.item) {
+        log.debug('Line:', `${line.item} ${line.rate} ${line.quantity}`);
+    }
+```
+
 ## Breaking changes (users coming from NFT)
-- The distribution method has changed from a zip file installed in your project to a git submodule approach. If/when Netsuite supports node_modules we will revisit this approach.
+- The distribution method has changed from a zip file installed in your project to a git submodule approach. If/when Netsuite supports node_modules we will revisit this approach. You will need to update your build command to copy `framework/thirdparty` to your dist folder.
 - All base records have been moved under `DataAccess/BaseRecords`
 - All record/sublist field decorators have been moved under `DataAccess/FieldDescriptors`. For now we export this from `Record.ts`/`Sublist.ts`. We may mark these as deprecated in the future.
 - ThirdParty libraries are now moved under `thirdparty`. `thirdparty/core` has libraries required for Framework functionality. See ThirdParty -> Optional for details setup optional dependencies.
@@ -19,7 +42,7 @@ NS-Tools/Framework plans to offer two ways to use this project. The first method
 
 #### Submodule
 
-To install, navigate to your source directory, and run the command `git submodule add -b production --depth 1 git@github.com:ns-tools/framework.git` from the directory you want framework to clone the subfolder into.
+To install, navigate to your source directory, and run the command `git submodule add -b production --depth 1 git@github.com:ns-tools/framework.git` from the directory you want framework to clone the subfolder into. You'll need to update your build process to copy `framework/thirdparty` to your dist folder since tsc does not copy js files.
 
 For example if you project lives under src you would run `cd src` and then the git submodule command.
 
