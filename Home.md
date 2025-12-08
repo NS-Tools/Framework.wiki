@@ -1,5 +1,4 @@
 # NS Tools Framework
-==================
 
 NS-Tools/Framework is a fork of exploreconsulting/netsuite-fasttrack-toolkit-ss2.
 
@@ -32,7 +31,7 @@ The data access layer makes working with SuiteScript 2.x n/record a breeze by al
 - The distribution method has changed from a zip file installed in your project to a git submodule approach. If/when Netsuite supports node_modules we will revisit this approach. You will need to update your build command to copy `framework/thirdparty` to your dist folder.
 - All base records have been moved under `DataAccess/BaseRecords`
 - All record/sublist field decorators have been moved under `DataAccess/FieldDescriptors`. For now we export this from `Record.ts`/`Sublist.ts`. We may mark these as deprecated in the future.
-- ThirdParty libraries are now moved under `thirdparty`. `thirdparty/core` has libraries required for Framework functionality. See ThirdParty -> Optional for details setup optional dependencies.
+- ThirdParty libraries are now moved under `thirdparty`. `thirdparty/core` has libraries required for Framework functionality. All other tools have been moved to `thirdparty/optional`. 
 
 ## Installation
 
@@ -58,22 +57,21 @@ To update run the command `git submodule update --remote` to pull in the latest 
 
 1. Fork the NS-Tools/Framework-Integration repository
 2. Clone the project
-3. Copy `.env.example` to `.env`
-4. Run `npm run template:initialize` to update the environment based on the .env file. This will handle converting the integration project into your project base.
+3. Follow the instructions on the readme for the account setup, and building the environment.
 
 ## ThirdParty Libraries
 
 ### Core Libraries
 NS Tools Framework includes the following third party frameworks for core functionality.
-
 - Node-SQL-Parser: We only package the transactsql part of the package.
 - Aurelia-Logging: We include this package for `Logger` functionality.
 - Aurelia-Logging-Console: We include this package for `Logger` functionality.
 
 ### Optional Libraries
-We offer the following optional packages. To install the optional packages run `npm run thirdparty:setup`, and to update the packages run `npm run thirdparty:update` from the framework directory.
-
+We offer the following optional packages. 
 - Immutable
 - Lodash
 - BigNumber
 - Moment
+- PapaParse
+
