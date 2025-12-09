@@ -1,4 +1,19 @@
-# NS Tools Framework
+# NS Tools/Framework
+
+Framework is a unopinionated batteries included framework for writing Netsuite SuiteScripts 2.x code. 
+
+It includes the following features
+- nsdal: An lite ActiveRecord DAL for working with n/record. Say goodbye to getValue/Text, and say hello to salesOrder.entity and salesOrder.entityText!
+- Logger: A helpful addition to the n/log module that allows you to log the entry/exit functions of a namespace automatically.
+- Search/Query: A collection of helpful functions for working with n/search and n/query
+- Governance management: Helps you easily reschedule tasks, and check the remaining usage.
+
+We also bundle the following optional third party libraries:
+- Immutable.js
+- Lodash - Deprecated, will by dropped in a future version. Use [Ramda](https://github.com/ramda/ramda) instead!
+- Ramda - A functional library which makes it easier to work with N/modules
+- momentjs - Deprecated, will be dropped in a future version. use dayjs instead.
+- BigNumber - A library for working with large numbers. Tired of seeing 1.1112? Need 5+ degrees of precision? This is the library for you!
 
 NS-Tools/Framework is a fork of exploreconsulting/netsuite-fasttrack-toolkit-ss2.
 
