@@ -45,7 +45,7 @@ To install, navigate to your source directory, and run the command `git submodul
 
 For example if you project lives under src you would run `cd src` and then the git submodule command.
 
-To update run the command `git submodule update --remote` to pull in the latest changes to Framework.
+To update run the command `git submodule update --remote --merge` to pull in the latest changes to Framework.
 
 #### Build
 
@@ -58,6 +58,18 @@ To update run the command `git submodule update --remote` to pull in the latest 
 1. Fork the NS-Tools/Framework-Integration repository
 2. Clone the project
 3. Follow the instructions on the readme for the account setup, and building the environment.
+
+#### Pinning Framework version
+You can pin a specific version of Framework by using commands similar to these. Note replace {version} with the version number. You can find a list of releases by running `git tag --list`.
+
+1. cd src/Framework
+2. git checkout v{version}
+3. cd ..
+4. git add Framework
+5. cd ..
+6. git submodule update --remote --merge
+5. git commit -m "Updated Framework version to v{version}"
+6. git push
 
 ## ThirdParty Libraries
 
@@ -74,4 +86,3 @@ We offer the following optional packages.
 - BigNumber
 - Moment
 - PapaParse
-
