@@ -1,23 +1,13 @@
 # NS Tools/Framework
 
-Framework is a unopinionated batteries included framework for writing Netsuite SuiteScripts 2.x code. 
+Framework is a unopinionated batteries included framework for writing Netsuite SuiteScripts 2.x code. Framework is a fork of `exploreconsulting/netsuite-fasttrack-toolkit-ss2` which has now been privated.
 
 It includes the following features
-- nsdal: An lite ActiveRecord DAL for working with n/record. Say goodbye to getValue/Text, and say hello to salesOrder.entity and salesOrder.entityText!
+- nsdal: An lite ActiveRecord DAL for working with n/record. Say goodbye to record.getValue/Text, and say hello to salesOrder.entity and salesOrder.entityText!
 - Logger: A helpful addition to the n/log module that allows you to log the entry/exit functions of a namespace automatically.
 - Search/Query: A collection of helpful functions for working with n/search and n/query
 - Governance management: Helps you easily reschedule tasks, and check the remaining usage.
-
-We also bundle the following optional third party libraries:
-- Immutable.js
-- Lodash - Deprecated, will by dropped in a future version. Use [Ramda](https://github.com/ramda/ramda) instead!
-- Ramda - A functional library which makes it easier to work with N/modules
-- momentjs - Deprecated, will be dropped in a future version. use dayjs instead.
-- BigNumber - A library for working with large numbers. Tired of seeing 1.1112? Need 5+ degrees of precision? This is the library for you!
-
-NS-Tools/Framework is a fork of exploreconsulting/netsuite-fasttrack-toolkit-ss2.
-
-The original developers have privated the repository/npm package. Original project license is MIT based on the project.json license grant, and issue#4 under the original repository (https://web.archive.org/web/20201019155508/https://github.com/ExploreConsulting/netsuite-fasttrack-toolkit-ss2/issues/4)
+- Hand selected libraries that are bundled and ready to use in NetSuite!
 
 # Basic Overview
 
@@ -101,3 +91,9 @@ We offer the following optional packages.
 - BigNumber
 - Moment
 - PapaParse
+
+## License
+
+Framework is licensed under MIT. You are free to use it in your projects free of charge. 
+
+The original project license is MIT based on the project.json license grant, speaking with Shawn Talbert, and issue#4 under the original repository (https://web.archive.org/web/20201019155508/https://github.com/ExploreConsulting/netsuite-fasttrack-toolkit-ss2/issues/4)
